@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio</title>
+  <link rel="stylesheet" href="assets/tochazos.css">
+</head>
+<body>
+
+  <!-- Esto es el contenedor principal de la pagina y lo que hace es mostrar 
+   el contenido principal de la pagina -->
+  <div id="app-contenedor">
+    <main id="main-content">
+      <section id="section-hero">
+        <div id="texto-hero">
+          <div id="tag-intro">Indie Game Studio</div>
+          <h1>Desgracia Studios</h1>
+          <p>
+            Un espacio donde desarrollamos ideas, prototipos y videojuegos indie con identidad propia.
+            Exploramos mecánicas, narrativa y diseño visual sin limitaciones.
+          </p>
+
+          <!-- Todos estos son botones que es para bajar a otras partes de la pagina
+           y visualizar diferentes secciones -->
+          <div id="buttons-action">
+            <a href="#proyectos" class="btn primary">Ver proyectos</a>
+            <a href="#sobre" class="btn">Conócenos</a>
+          </div>
+          <div id="box-contador">
+            <div id="counter-projects">3</div>
+            <small>ideas en desarrollo</small>
+          </div>
+        </div>
+
+          <!-- En esta parte van el grid que se visualizan imagene con distintos textos
+           para representar diferentes aspectos de nuestro trabajo -->
+          <div id="grid-visual">
+            <div class="visual-card big" style="background-image:url('assets/videojuego.jpg')">
+              <h3>Videojuegos</h3>
+            </div>
+            <div class="visual-card" style="background-image:url('assets/ideas.png')">
+              <h3>Ideas</h3>
+            </div>
+            <div class="visual-card" style="background-image:url('assets/prototipo.jpg')">
+              <h3>Prototipos</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Esta seccion viene siendo como una carta de presentacion osbre quienes somos -->
+      <section id="sobre" class="card" style="margin-top:60px;">
+        <h2 class="page-title">¿Qué es Desgracia Studios?</h2>
+        <p class="page-text">
+          Somos un pequeño estudio independiente enfocado en la creación de videojuegos con estética simple,
+          mecánicas experimentales y una identidad propia. Cada proyecto es una prueba de concepto o una idea
+          que busca evolucionar con el tiempo.
+        </p>
+      </section>
+
+      <!-- Esta parte muestra los proyectos en desarrollo que tenemos y de que trata -->
+      <section id="proyectos" style="margin-top:60px;">
+        <h2 class="page-title">Proyectos</h2>
+        <p class="page-text">Algunos de nuestros desarrollos en progreso.</p>
+        <div id="grid-caracteristicas">
+          <div class="feature-card">
+            <h3>Tochazos</h3>
+            <p>Proyecto principal con mecánicas experimentales y estilo arcade.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Prototipos</h3>
+            <p>Ideas rápidas y pruebas de gameplay en desarrollo constante.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Deep Dungeon</h3>
+            <p>Un juego RPG en desarrollo...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Esta parte muestra el formulario de registro para recibir actualizaciones de los proyectos -->
+      <section style="margin-top:60px;" class="card">
+        <h2 class="page-title">Registro</h2>
+        <p class="page-text">
+          Si quieres recibir noticias sobre nuestros proyectos, lanzamientos o simplemente quieres estar al tanto de lo que hacemos, puedes registrarte con tu correo electrónico.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
